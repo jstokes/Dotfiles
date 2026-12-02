@@ -12,3 +12,4 @@
 host.el
 fish/conf.d
 jj/repos
+.clojure/.cpcache/
